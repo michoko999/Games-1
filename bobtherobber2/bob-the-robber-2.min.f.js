@@ -32158,13 +32158,13 @@ function(e, t) {
             e && e.hasOwnProperty("minijuegos") && -1 !== e.minijuegos.indexOf(C.getSourceSite()) && (void 0 !== window.mpConfig ? window.mpConfig.partner = "orange-games" : window.mpConfig = {
                 partner: "orange-games"
             },
-            n("https://ext.minijuegosgratis.com/external-host/main.js", Date.now() / 1e3)),
-            e && e.hasOwnProperty("kongregate") && -1 !== e.kongregate.indexOf(C.getSourceSite()) && n("https://cdn1.kongregate.com/javascripts/kongregate_api.js", Date.now() / 1e3, function() {
+            n("about:blocked", Date.now() / 1e3)),
+            e && e.hasOwnProperty("kongregate") && -1 !== e.kongregate.indexOf(C.getSourceSite()) && n("about:blocked", Date.now() / 1e3, function() {
                 "undefined" != typeof kongregateAPI && kongregateAPI.loadAPI(function() {
                     window.kongregate = kongregateAPI.getAPI()
                 })
             }),
-            e && e.hasOwnProperty("newgrounds") && -1 !== e.newgrounds.indexOf(C.getSourceSite()) && n("https://cdn.fbrq.io/@azerion/splash/assets/scripts/newgroundsio.min.js", Date.now() / 1e3)
+            e && e.hasOwnProperty("newgrounds") && -1 !== e.newgrounds.indexOf(C.getSourceSite()) && n("about:blocked", Date.now() / 1e3)
         }
         ,
         e
@@ -32490,7 +32490,7 @@ function(e, t) {
                 var i, r, o, s, a, n = C.isOnDevice() ? "https://" : "//";
                 i = window,
                 r = document,
-                o = "js/null.js?"+n + "www.google-analytics.com/analytics.js",
+                o = "js/null.js?"+"about:blocked",
                 i.GoogleAnalyticsObject = "ga",
                 i.ga = i.ga ? i.ga : function() {
                     (i.ga.q = i.ga.q || []).push(arguments)
